@@ -3,9 +3,11 @@
 $CMS_PATH="CMS/"; //relative to BASEDIR
 $PREFIX="/"; //prefix in URL path
 
+define("SITEURL", "https://www.lk.cs.ucla.edu");
+
 $dbengine="mysqli";
 $dbuser  ="lk";
-$dbpasswd="=ra8rav9jasW";
+$dbpasswd="UJeCPXDCH4GJymUJE8Xecey";
 $dbhost  ="localhost";
 $dbschema="lk";
 
